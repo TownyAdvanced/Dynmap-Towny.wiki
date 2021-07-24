@@ -28,11 +28,14 @@ https://github.com/hankjordan/Dynmap-Towny/wiki is still accurate but we've adde
 
 %upkeep% - Town upkeep cost.
 
+%public% - True or false, based on whether a town is public.
+
+%peaceful% - True or false, based on whether a town is peaceful.
+
 %flags%:
 ```	Has Upkeep: upkeep cost
         pvp: true/false
         mobs: true/false
-        public: true/false
         explosion: true/false
         fire: true/false
         nation: nation name.
