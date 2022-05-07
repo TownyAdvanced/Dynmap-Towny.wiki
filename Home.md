@@ -16,6 +16,8 @@ https://github.com/hankjordan/Dynmap-Towny/wiki is still accurate but we've adde
 
 %founded% - Registered date.
 
+%towntrusted% - A list of residents which are trusted in the town.
+
 %board% - Town board message.
 
 %tax% - Town taxes.
