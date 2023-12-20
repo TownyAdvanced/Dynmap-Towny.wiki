@@ -1,5 +1,3 @@
-https://github.com/hankjordan/Dynmap-Towny/wiki is still accurate but we've added a few more strings you can put into the infowindow.
-
 ### config.yml infowindow options:
 
 %regionname% - Town name.
