@@ -32,6 +32,8 @@
 
 %peaceful% - True or false, based on whether a town is peaceful.
 
+%conquered% - True or false, based on whether a town is conquered by a nation.
+
 %flags%:
 ```	Has Upkeep: upkeep cost
         pvp: true/false
